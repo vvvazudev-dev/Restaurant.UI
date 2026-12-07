@@ -9,6 +9,7 @@ on:
       - feature/module-04-menu-management
       - feature/m02-enh-01-access-management
       - feature/module-04-offers-public-menu
+      - feature/ui-std-001
   pull_request:
     branches: [main]
 
@@ -39,6 +40,8 @@ jobs:
       - run: npm ci
         working-directory: ${{ matrix.app }}
       - run: npm audit --audit-level=high
+        working-directory: ${{ matrix.app }}
+      - run: npm run check:design
         working-directory: ${{ matrix.app }}
       - run: npm run check:api
         working-directory: ${{ matrix.app }}

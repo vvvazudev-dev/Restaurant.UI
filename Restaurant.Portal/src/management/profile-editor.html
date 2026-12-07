@@ -69,7 +69,7 @@
     <p>Presentation language: {{ languageName() }}</p>
     @let brand = preview();
     <div class="branding-preview" [attr.lang]="brand.language ?? 'en'"
-      [style.border-block-start-color]="color(brand.primaryColor, '#793a23')" [style.border-block-end-color]="color(brand.secondaryColor, '#d6c9c0')">
+      [style.border-block-start-color]="color(brand.primaryColor, 'var(--brand)')" [style.border-block-end-color]="color(brand.secondaryColor, 'var(--outline)')">
       @if (webUrl(brand.bannerUrl); as banner) { <img class="cover" [src]="banner" alt="" referrerpolicy="no-referrer"> }
       <div class="branding-preview-content">
         @if (webUrl(brand.logoUrl); as logo) { <img class="logo" [src]="logo" alt="" referrerpolicy="no-referrer"> }

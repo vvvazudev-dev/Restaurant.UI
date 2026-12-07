@@ -1,4 +1,4 @@
-import { Component, DestroyRef, computed, inject, output, signal } from '@angular/core';
+import { Component, DestroyRef, ElementRef, viewChild, computed, inject, output, signal } from '@angular/core';
 import type { components } from '../../../shared/saas-api.generated';
 import { failureMessage } from '../../../shared/saas/saas-ui';
 import { read, saas, write } from './saas-api';
@@ -11,6 +11,26 @@ type Administrator = components['schemas']['Administrator'];
 })
 export class AccessManagement {
   readonly saved = output<void>();
+  protected readonly permissionDialog = viewChild<ElementRef<HTMLDialogElement>>('permissionDialog');
+  private permissionTrigger?: HTMLButtonElement;
+
+  protected openPermissions(trigger: HTMLButtonElement): void {
+    this.permissionTrigger = trigger;
+    this.permissionDialog()?.nativeElement.showModal();
+  }
+
+  protected closePermissions(): void {
+    this.permissionDialog()?.nativeElement.close();
+    this.restorePermissionFocus();
+  }
+
+  protected restorePermissionFocus(): void {
+    this.permissionTrigger?.focus();
+  }
+
+  protected reset(): void {
+    this.change([...this.current()]);
+  }
   protected readonly search = signal('');
   protected readonly page = signal(1);
   protected readonly total = signal(0);
@@ -106,6 +126,8 @@ export class AccessManagement {
     this.selectionRequest?.abort();
     const controller = new AbortController();
     this.selectionRequest = controller;
+    this.permissionDialog()?.nativeElement.close();
+    this.filter.set('');
     this.administrator.set(administrator);
     this.version.set('');
     this.selected.set([]);

@@ -1,0 +1,13 @@
+{
+  "verification": "Codex native app-server skills/list with forceReload=true",
+  "cwd": "/workspace/Restaurant.UI",
+  "runtime": "codex-cli 0.172.0-alpha.2",
+  "skill": {
+    "name": "restaurant-ui",
+    "description": "Create, modify or review EasyMenu UI across Global Admin, Restaurant Portal, Guest App and identity presentation using the mandatory shared design system.",
+    "path": "/workspace/Restaurant.UI/.agents/skills/restaurant-ui/SKILL.md",
+    "scope": "repo",
+    "enabled": true,
+    "pluginId": null
+  }
+}

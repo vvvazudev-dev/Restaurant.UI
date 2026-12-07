@@ -16,7 +16,8 @@
             "tsConfig": "tsconfig.app.json",
             "styles": [
               "../shared/foundation.css",
-              "../shared/saas/saas.css"
+              "../shared/saas/saas.css",
+              "../shared/design-system/responsive.scss"
             ],
             "baseHref": "/global-admin/"
           },

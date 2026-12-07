@@ -1,122 +1,16 @@
-main:has(.saas-space) {
-  width: min(100% - 2rem, 72rem);
-}
-
-.saas-space {
-  margin-top: 1.5rem;
-}
-
-.saas-space h2 {
-  margin-block: 0 1rem;
-}
-
-.saas-space h3 {
-  margin-block: 0 1rem;
-  font-size: 1.1rem;
-}
-
-.saas-menu,
-.saas-select {
-  display: flex;
-  flex-wrap: wrap;
-  align-items: center;
-  gap: 0.75rem;
-  margin-bottom: 1rem;
-}
-
-.saas-menu button {
-  background: white;
-  border-color: var(--outline);
-  color: var(--accent);
-}
-
-.saas-menu button[aria-pressed="true"] {
-  background: var(--accent);
-  color: white;
-  border-color: var(--accent);
-}
-
-.saas-layout {
-  display: grid;
-  gap: 1rem;
-}
-
-.saas-layout > .surface {
-  min-width: 0;
-}
-
-.saas-fields {
-  display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(min(100%, 15rem), 1fr));
-  gap: 0.9rem;
-  margin-bottom: 1rem;
-}
-
-.saas-field {
-  min-width: 0;
-}
-
-.saas-field label,
-.saas-select label {
-  display: block;
-  margin-bottom: 0.35rem;
-  font-weight: 600;
-}
-
-.saas-field input,
-.saas-field select,
-.saas-select select {
-  display: block;
-  width: 100%;
-  min-height: 2.75rem;
-  padding: 0.45rem 0.6rem;
-  border: 1px solid var(--muted);
-  border-radius: 0.4rem;
-  background: white;
-  color: inherit;
-  font: inherit;
-}
-
-.saas-field [aria-invalid="true"] {
-  border: 2px solid #9b2635;
-}
-
-.saas-field-message {
-  margin-top: 0.3rem;
-  font-size: 0.9rem;
-}
-
-.saas-field-message p {
-  margin-bottom: 0.25rem;
-}
-
-.saas-space .saas-error {
-  color: #982637;
-}
-
-.saas-space form > p {
-  margin-block: 0.7rem 0;
-}
-
-.saas-table-scroll {
-  max-width: 100%;
-  overflow-x: auto;
-}
-
-.saas-table-scroll table {
-  width: 100%;
-  border-collapse: collapse;
-  text-align: left;
-}
-
-.saas-table-scroll td,
-.saas-table-scroll th {
-  padding: 0.55rem 0.8rem;
-  border-bottom: 1px solid var(--outline);
-  vertical-align: top;
-  overflow-wrap: anywhere;
-}
-
-.saas-table-scroll th {
-  white-space: nowrap;
-}
+main:has(.saas-space) { width: 100%; }
+.saas-space { margin-top: var(--space-6); }
+.saas-space h2, .saas-space h3 { margin-block: 0 var(--space-4); }
+.saas-select { display: flex; flex-wrap: wrap; align-items: center; gap: var(--space-3); margin-bottom: var(--space-4); }
+.saas-menu { margin-bottom: var(--space-4); }
+.saas-layout > .surface { min-width: 0; }
+.saas-fields { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 15rem), 1fr)); gap: var(--space-4); margin-bottom: var(--space-4); }
+.saas-field { min-width: 0; }
+.saas-field label, .saas-select label { display: block; margin-bottom: var(--space-1); font-weight: var(--weight-semibold); }
+.saas-field-message { margin-top: var(--space-1); font-size: var(--text-small); }
+.saas-field-message p { margin-bottom: var(--space-1); }
+.saas-space form > p { margin-block: var(--space-3) 0; }
+.saas-table-scroll { max-width: 100%; overflow-x: auto; }
+.saas-table-scroll table { width: 100%; border-collapse: collapse; text-align: left; }
+.saas-table-scroll td, .saas-table-scroll th { padding: var(--space-3); border-bottom: 1px solid var(--outline); vertical-align: top; overflow-wrap: anywhere; }
+.saas-table-scroll th { white-space: nowrap; }

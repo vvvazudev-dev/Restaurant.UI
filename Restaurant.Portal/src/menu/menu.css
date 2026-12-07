@@ -1,65 +1,52 @@
 .menu-surface {
-  margin-block: 1rem;
+  margin-block: var(--space-4);
 }
 
 .menu-actions {
   display: flex;
   flex-wrap: wrap;
   align-items: baseline;
-  gap: 0.75rem;
-  margin-block: 0.75rem;
+  gap: var(--space-3);
+  margin-block: var(--space-3);
 }
 
 .menu-list {
-  padding-left: 1.5rem;
+  padding-left: var(--space-6);
 }
 
 .menu-list li {
-  margin-block: 0.4rem;
+  margin-block: var(--space-2);
 }
 
 .menu-list button {
-  margin-right: 0.5rem;
+  margin-right: var(--space-2);
 }
 
 .menu-fieldset {
   min-width: 0;
-  margin: 1rem 0;
-  padding: 0.75rem;
+  margin: var(--space-4) 0;
+  padding: var(--space-3);
   border: 1px solid var(--outline);
-  border-radius: 0.5rem;
+  border-radius: var(--radius-control);
 }
 
 .menu-fieldset legend {
-  font-weight: 600;
-  padding-inline: 0.25rem;
+  font-weight: var(--weight-semibold);
+  padding-inline: var(--space-1);
 }
 
-restaurant-menu-workspace .saas-field textarea {
-  display: block;
-  box-sizing: border-box;
-  width: 100%;
-  min-height: 4.5rem;
-  padding: 0.5rem 0.6rem;
-  border: 1px solid var(--muted);
-  border-radius: 0.4rem;
-  background: white;
-  color: inherit;
-  font: inherit;
-  resize: vertical;
-}
 
 .menu-checkbox {
   display: flex;
   align-items: baseline;
-  gap: 0.5rem;
-  margin-block: 0.75rem;
+  gap: var(--space-2);
+  margin-block: var(--space-3);
 }
 
 .menu-hint {
-  margin-block: 0.25rem 0.75rem;
+  margin-block: var(--space-1) var(--space-3);
 }
 
 .menu-status {
-  margin-block: 0.75rem;
+  margin-block: var(--space-3);
 }

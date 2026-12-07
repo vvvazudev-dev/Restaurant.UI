@@ -13,7 +13,8 @@
     "generate:api": "node ../tools/generate-api.mjs",
     "check:api": "node ../tools/generate-api.mjs --check",
     "generate:saas-api": "node ../tools/generate-api.mjs --saas",
-    "check:saas-api": "node ../tools/generate-api.mjs --saas --check"
+    "check:saas-api": "node ../tools/generate-api.mjs --saas --check",
+    "check:design": "node ../tools/check-design-system.mjs && node ../tools/sync-design-assets.mjs --check"
   },
   "dependencies": {
     "@angular/common": "22.3.0",

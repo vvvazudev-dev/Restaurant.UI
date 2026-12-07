@@ -2,43 +2,43 @@ fieldset {
   min-inline-size: 0;
   margin: 0;
   border: 1px solid var(--outline);
-  border-radius: 0.5rem;
+  border-radius: var(--radius-control);
 }
 
 legend {
-  padding-inline: 0.4rem;
-  font-weight: 600;
+  padding-inline: var(--space-2);
+  font-weight: var(--weight-semibold);
 }
 
 form + form,
 .record + .record {
-  margin-top: 1rem;
+  margin-top: var(--space-4);
 }
 
 .choices,
 .saas-field {
-  margin-bottom: 0.75rem;
+  margin-bottom: var(--space-3);
 }
 
 .choices label {
   display: flex;
   align-items: center;
-  gap: 0.5rem;
+  gap: var(--space-2);
   min-height: 2rem;
 }
 
 summary {
   cursor: pointer;
   width: fit-content;
-  padding-block: 0.4rem;
+  padding-block: var(--space-2);
 }
 
 details {
-  margin-top: 0.5rem;
+  margin-top: var(--space-2);
 }
 
 h5 {
-  margin-block: 0 0.35rem;
-  font-size: 1rem;
+  margin-block: 0 var(--space-1);
+  font-size: var(--text-emphasis);
   overflow-wrap: anywhere;
 }

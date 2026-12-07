@@ -1,0 +1,13 @@
+<main>
+  <h1>EasyMenu component gallery</h1>
+  <p>Development preview of the shared controls used by all applications.</p>
+  <nav class="saas-menu" aria-label="Gallery sections"><a class="action" href="#controls">Controls</a><a class="action secondary" href="#states">States</a><a class="action secondary" href="#table">Responsive table</a></nav>
+  <section id="controls" class="surface"><h2>Actions and forms</h2>
+    <div class="action-row"><button>Primary</button><button class="secondary">Secondary</button><button class="review">Review</button><button class="accept">Accept</button><button class="ready">Mark ready</button><button class="success">Complete</button><button class="destructive">Delete</button><button disabled>Unavailable</button></div>
+    <form (submit)="$event.preventDefault()"><div class="saas-fields"><div class="saas-field"><label for="gallery-name">Name</label><input id="gallery-name" required aria-describedby="gallery-help"><p id="gallery-help">Required field</p></div><div class="saas-field"><label for="gallery-select">Availability</label><select id="gallery-select"><option>Available</option><option>Unavailable</option></select></div></div><label><input type="checkbox">Allow this option</label><button type="submit">Validate form</button></form>
+    <button class="secondary" (click)="dialog.showModal()">Open confirmation</button>
+    <dialog #dialog aria-labelledby="gallery-dialog-title"><h2 id="gallery-dialog-title">Review changes</h2><p>Confirm this demonstration action.</p><div class="action-row"><button (click)="dialog.close()">Confirm</button><button class="secondary" (click)="dialog.close()">Cancel</button></div></dialog>
+  </section>
+  <section id="states" class="surface"><h2>Feedback and hierarchy</h2><span class="status">Under review</span><p role="status">Loading example…</p><p role="alert">Example validation error. Check the field and retry.</p><p>No records to show.</p></section>
+  <section id="table" class="surface"><h2>Responsive table</h2><div class="saas-table-scroll" tabindex="0" role="region" aria-label="Example records"><table class="responsive-table" role="table"><thead role="rowgroup"><tr role="row"><th role="columnheader" scope="col">Name</th><th role="columnheader" scope="col">Status</th></tr></thead><tbody role="rowgroup"><tr role="row"><td role="cell" data-label="Name">Example record</td><td role="cell" data-label="Status">Available</td></tr></tbody></table></div></section>
+</main>

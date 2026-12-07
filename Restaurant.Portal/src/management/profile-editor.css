@@ -1,33 +1,24 @@
 fieldset {
   min-inline-size: 0;
-  margin: 0 0 1rem;
+  margin: 0 0 var(--space-4);
   border: 1px solid var(--outline);
-  border-radius: 0.5rem;
+  border-radius: var(--radius-control);
 }
 
 legend {
-  padding-inline: 0.4rem;
-  font-weight: 600;
+  padding-inline: var(--space-2);
+  font-weight: var(--weight-semibold);
 }
 
 fieldset .saas-fields {
   margin-bottom: 0;
 }
 
-textarea {
-  width: 100%;
-  min-height: 4rem;
-  padding: 0.45rem 0.6rem;
-  border: 1px solid var(--muted);
-  border-radius: 0.4rem;
-  font: inherit;
-  resize: vertical;
-}
 
 .branding-preview {
   border: 1px solid var(--outline);
   border-block-width: 0.6rem;
-  border-radius: 0.5rem;
+  border-radius: var(--radius-control);
   overflow: hidden;
   overflow-wrap: anywhere;
 }
@@ -44,14 +35,14 @@ textarea {
   width: 4rem;
   height: 4rem;
   object-fit: contain;
-  margin-inline-end: 0.75rem;
+  margin-inline-end: var(--space-3);
 }
 
 .branding-preview-content {
   display: flow-root;
-  padding: 1rem;
+  padding: var(--space-4);
 }
 
 h4 {
-  margin-block: 0 0.5rem;
+  margin-block: 0 var(--space-2);
 }

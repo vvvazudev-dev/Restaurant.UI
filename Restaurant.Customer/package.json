@@ -11,7 +11,9 @@
     "start": "ng serve",
     "test": "ng test --watch=false",
     "generate:api": "node ../tools/generate-api.mjs",
-    "check:api": "node ../tools/generate-api.mjs --check"
+    "check:api": "node ../tools/generate-api.mjs --check",
+    "check:design": "node ../tools/check-design-system.mjs && node ../tools/sync-design-assets.mjs --check",
+    "prebuild": "node ../tools/sync-design-assets.mjs"
   },
   "dependencies": {
     "@angular/core": "22.3.0",

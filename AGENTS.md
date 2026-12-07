@@ -2,6 +2,10 @@
 
 Read [Angular standards](docs/standards/angular.md) and [shared context](docs/project/shared-context.md). Resolve the canonical API checkout before using shared roles, approvals, or contracts. Pause dependent work if the required canonical input cannot be verified. The Business Analyst is the sole product-owner contact for requirements. Use the existing cloud checkouts. Create a worktree only on explicit request.
 
+## Mandatory UI design system
+
+For every UI-related task, read and follow [.agents/skills/restaurant-ui/SKILL.md](.agents/skills/restaurant-ui/SKILL.md), including its local references. Reuse shared tokens, responsive rules and components across all applications. Run `node tools/check-design-system.mjs` and required UI QA. Figma is optional. Preserve approved business and security behavior.
+
 ## Lean Development and Token Efficiency Policy
 
 Follow the canonical policy in the API checkout’s `AGENTS.md`. Reuse existing Angular components and generated clients, limit reads and changes to the approved scope, and run targeted tests during implementation. Publish coordinated PRs only after the complete module passes mandatory verification.

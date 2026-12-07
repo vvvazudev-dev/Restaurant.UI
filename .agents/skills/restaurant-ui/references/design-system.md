@@ -1,0 +1,17 @@
+# EasyMenu design system
+
+Soft Monochrome uses near-white management background, white surfaces, black text/actions, minimal borders, restrained shadows and no decorative gradients or animation. Desktop navigation is horizontal and floating; smaller screens use compact wrapping navigation with every authorized destination accessible. Guest pages prioritize existing food photography, clear prices, offers, descriptions, allergens and availability. Preserve configurable branding as scoped data; never replace global security or focus styles with brand values.
+
+The single palette is in tokens.css: primary/text #080808, brand #C83D19, management #F2F3F3, guest #F5F5F5, surface white, muted #737373, border #E5E5E5, review/info #3659A5, accept #B9441C, ready #F4CD65, success #216D4E, destructive #A3323E. Use semantic variables, white foreground on dark actions and dark foreground on amber. Soft states include text/icons, never color alone. Test actual contrast, especially muted text on non-white backgrounds. Use standard text instead if contrast fails. Disabled controls remain legible and identifiable.
+
+Typography uses the shared Inter stack with Noto Sans Malayalam/Devanagari and system fallbacks; no external font request is required. Supporting text 12px, body 14px, section headings 18–20px, page headings 24–32px. Weights 400/500/600/700, readable line-height and no clipped translated content. All spacing uses 4px-based shared tokens. Mobile/tablet/desktop page padding is 16/24/32px.
+
+Buttons are content width, 44px minimum targets, 12px radius, 14px medium/semibold text and optional 18px icons. Semantic variants primary, review, accept, ready, success, secondary, destructive and disabled belong in shared CSS. No sliders, decorative arrows or giant circular controls. Forms use native labelled inputs/selects with 44px controls, help/error associations, visible required state, server errors and disabled/loading handling. Do not rely on placeholder labels. Use autocomplete/multiselect with keyboard selection and selected counts; retain selection while filtering.
+
+Cards use 20px radius, dialogs 24px, pills fully rounded. Shared forms and tables retain existing contracts. Tables have real headers; mobile cards show field labels and readable values, or a labelled keyboard-scrollable region where necessary. Pagination communicates current page/count and disabled boundaries. Dashboard metrics show meaningful existing data only.
+
+Dialogs/sheets have an accessible name, constrained scrolling, keyboard escape, focus containment and restoration to trigger. Explicit confirmation shows the target and consequences before mutations. Navigation is permission filtered using existing session state. Page headings follow one logical hierarchy. Loading/status uses appropriate live regions; empty/error/authorization states explain available next steps without exposing protected information.
+
+Restaurant operations retain existing profile/staff/menu/branch/inheritance workflows. Guest images use meaningful alt text and existing safe URLs with stable geometry; no invented food records or unfinished ordering behavior. Scope any configurable branding exceptions to existing preview/catalog data and document them.
+
+PWA theme/background metadata cannot consume CSS variables. tools/sync-design-assets.mjs derives it from the shared guest token; do not hand-edit generated metadata. Brand preview fallback uses shared CSS variables; user-configured color data remains validated by the existing editor.

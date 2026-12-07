@@ -17,7 +17,8 @@
     "generate:restaurant-api": "node ../tools/generate-api.mjs --restaurant",
     "check:restaurant-api": "node ../tools/generate-api.mjs --restaurant --check",
     "generate:menu-api": "node ../tools/generate-api.mjs --menu",
-    "check:menu-api": "node ../tools/generate-api.mjs --menu --check"
+    "check:menu-api": "node ../tools/generate-api.mjs --menu --check",
+    "check:design": "node ../tools/check-design-system.mjs && node ../tools/sync-design-assets.mjs --check"
   },
   "dependencies": {
     "@angular/common": "22.3.0",

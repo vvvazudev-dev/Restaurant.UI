@@ -2,6 +2,7 @@
     <ul class="menu-list">
       @for (item of orderedItems(); track item.id) {
         <li>
+          @for (image of item.details.images; track $index) { <img [src]="image" [alt]="item.name" loading="lazy" width="240"> }
           <h3>{{ item.name }}</h3>
           <p>{{ categoryLabel(item.categoryId) }} · {{ item.preparationMinutes }} min</p>
           <p>
@@ -15,7 +16,6 @@
           @if (item.status === 'soldOut') { <p>Sold out</p> }
           @if (item.status === 'scheduledUnavailable') { <p>Currently unavailable</p> }
           @if (item.details.description; as description) { <p>{{ description }}</p> }
-          @for (image of item.details.images; track $index) { <img [src]="image" [alt]="item.name" loading="lazy" width="240"> }
           @if (item.details.ingredients.length) { <p>Ingredients: {{ item.details.ingredients.join(', ') }}</p> }
           @if (item.details.allergens === null) { <p>Allergen information unknown.</p> }
           @else if (item.details.allergens.length) { <p>Allergens: {{ item.details.allergens.join(', ') }}</p> }

@@ -1,0 +1,20 @@
+@use './breakpoints' as bp;
+@media (min-width: bp.$tablet) { :root { --page-padding: var(--space-6); } }
+@media (min-width: bp.$desktop) { :root { --page-padding: var(--space-8); } .saas-layout { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+@media (max-width: (bp.$tablet - 1px)) {
+  .surface { padding: var(--space-4); }
+  .saas-fields { grid-template-columns: minmax(0, 1fr); }
+  .saas-menu { gap: var(--space-1); }
+  .saas-menu button { flex: 1 1 auto; }
+  .responsive-table thead { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); }
+  .responsive-table, .responsive-table tbody, .responsive-table tr, .responsive-table td { display: block; width: 100%; }
+  .responsive-table tr { border: 1px solid var(--outline); border-radius: var(--radius-control); margin-bottom: var(--space-3); padding: var(--space-2); }
+  .responsive-table td::before { content: attr(data-label); display: block; font-weight: 600; }
+  dialog { width: 100%; max-height: 90dvh; margin: auto 0 0; border-radius: var(--radius-dialog) var(--radius-dialog) 0 0; }
+}
+@media (max-width: (bp.$tablet - 1px)) {
+  .access-directory-table { display: none; }
+  .access-directory-cards { display: grid; gap: var(--space-3); padding: 0; list-style: none; }
+  .access-directory-cards li { padding: var(--space-3); border: 1px solid var(--outline); border-radius: var(--radius-control); overflow-wrap: anywhere; }
+}
+@media (max-width: (bp.$tablet - 1px)) { .saas-table-scroll .responsive-table { min-width: 0; } }
